@@ -4,6 +4,10 @@ from urllib.parse import urlsplit
 import sys
 
 URLS = [
+    'https://vellbyte.com/apps/the-advantage/',
+    'https://vellbyte.com/apps/the-advantage/basic-strategy-quiz/',
+    'https://vellbyte.com/apps/the-advantage/hi-lo-practice/',
+    'https://vellbyte.com/sitemap.xml',
     'https://vellbyte.com/',
     'https://vellbyte.com/apps/',
     'https://vellbyte.com/apps/trip-split/',

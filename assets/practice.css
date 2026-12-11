@@ -1,0 +1,22 @@
+.vb-lesson,.vb-library{padding-block:clamp(32px,5vw,72px)}
+.vb-lesson{max-width:780px}
+.vb-lesson .eyebrow{margin-block:36px 14px;line-height:1.6}
+.vb-lesson h1{font:normal clamp(2.4rem,6vw,4.7rem)/1.04 var(--serif);letter-spacing:-.04em;margin:0}
+.vb-library h2,.vb-next h2{font:normal clamp(2rem,4vw,3rem)/1.1 var(--serif);margin:16px 0 24px}
+.vb-note{color:var(--slate);font-size:.96rem;line-height:1.65}
+.vb-links,.vb-hand{display:flex;gap:18px;flex-wrap:wrap}
+.vb-links a,.vb-next{background:var(--pale);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,30px)}
+.vb-links a{flex:1 1 290px;line-height:1.55}
+.vb-links strong{display:block;font-size:1.25rem;color:var(--blue-deep);margin-bottom:10px}
+.vb-links a:hover strong{text-decoration:underline}
+.vb-drill{background:#0b3834;color:white;border-radius:20px;margin:18px 0;padding:clamp(16px,3vw,28px)}
+.vb-drill h2{font:600 clamp(1.1rem,3vw,1.45rem)/1.4 var(--sans);color:white;margin:0 0 20px}
+.vb-drill h2 span{color:#efca84;margin-right:14px;font-size:.9rem}
+.vb-hand{gap:14%;font-size:.9rem}
+.vb-cards{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 18px}
+.vb-cards b{display:grid;place-items:center;background:#fffcf4;color:#112a38;border-radius:6px;width:clamp(34px,9vw,54px);aspect-ratio:5/7;font:700 1.3rem var(--serif)}
+.vb-drill summary{padding:14px 0 6px;cursor:pointer;border-top:1px solid #48716d;color:#ffe2ab;font-weight:600;min-height:44px}
+.vb-drill strong{color:#ffe2ab}
+.vb-drill p{color:white;margin-bottom:4px}
+.vb-next .actions{display:flex;flex-wrap:wrap;gap:12px}
+.vb-next .button{white-space:normal}
